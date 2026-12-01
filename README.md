@@ -31,10 +31,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=alpha-odiero&label=PROFILE%20VIEWS&color=EA580C&style=flat-square" alt="Profile views" />
-
-</div>
-
 ---
 
 <div align="center">
