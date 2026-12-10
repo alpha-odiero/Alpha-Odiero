@@ -330,6 +330,12 @@ A personal portfolio showcasing engineering skills, technical projects, and prof
 
 <br/><br/>
 
+<a href="https://gitarena.dev/u/alpha-odiero">
+<img src="https://gitarena.dev/api/badge/alpha-odiero?timeframe=total&theme=light&color=purple" alt="GitArena Stats" />
+</a>
+
+<br/><br/>
+
 ### Contribution Snake
 
 <img width="100%" src="https://raw.githubusercontent.com/alpha-odiero/alpha-odiero/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
